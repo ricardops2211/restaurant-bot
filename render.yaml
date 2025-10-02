@@ -1,0 +1,25 @@
+services:
+  - type: web
+    name: restaurant-bot
+    env: docker
+    plan: free
+    healthCheckPath: /healthz
+    envVars:
+      - key: WHATSAPP_TOKEN
+        sync: false
+      - key: WHATSAPP_PHONE_NUMBER_ID
+        sync: false
+      - key: VERIFY_TOKEN
+        sync: false
+      - key: PUBLIC_BASE_URL
+        sync: false
+      - key: DEFAULT_LOCALE
+        value: es-PE
+      - key: LOG_LEVEL
+        value: INFO
+      - key: CACHE_TTL_SECONDS
+        value: "120"
+      - key: DATA_INDEX_URL
+        sync: false
+      - key: ADMIN_TOKEN
+        sync: false
